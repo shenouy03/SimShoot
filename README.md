@@ -13,6 +13,7 @@
   <a href="https://shenouy03.github.io/simshoot/"><img src="https://img.shields.io/badge/Project_Page-SimShoot-2862c9?style=flat-square" alt="Project Page"></a>
   <a href="https://shenouy03.github.io/simshoot/#sec-video"><img src="https://img.shields.io/badge/Demo_Video-Watch-0a7c63?style=flat-square" alt="Demo Video"></a>
   <a href="https://arxiv.org/abs/2611.37825"><img src="https://img.shields.io/badge/arXiv-2611.37825-b31b1b?style=flat-square" alt="arXiv 2611.37825"></a>
+  <a href="https://huggingface.co/papers/2611.37825"><img src="https://img.shields.io/badge/HF_Paper-2611.37825-ffd21e?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Paper"></a>
   <img src="https://img.shields.io/badge/Code_%26_Models-Coming_Soon-49525e?style=flat-square" alt="Code and Models Coming Soon">
 </p>
 
