@@ -12,7 +12,7 @@
 <p>
   <a href="https://shenouy03.github.io/simshoot/"><img src="https://img.shields.io/badge/Project_Page-SimShoot-2862c9?style=flat-square" alt="Project Page"></a>
   <a href="https://shenouy03.github.io/simshoot/#sec-video"><img src="https://img.shields.io/badge/Demo_Video-Watch-0a7c63?style=flat-square" alt="Demo Video"></a>
-  <img src="https://img.shields.io/badge/arXiv-Coming_Soon-b31b1b?style=flat-square" alt="arXiv Coming Soon">
+  <a href="https://arxiv.org/abs/2611.37825"><img src="https://img.shields.io/badge/arXiv-2611.37825-b31b1b?style=flat-square" alt="arXiv 2611.37825"></a>
   <img src="https://img.shields.io/badge/Code_%26_Models-Coming_Soon-49525e?style=flat-square" alt="Code and Models Coming Soon">
 </p>
 
@@ -63,7 +63,7 @@ To teach faithful photographic execution and action isolation, we construct **1,
 ## Release Roadmap
 
 - [x] Interactive Project Page & Demonstration Video ([shenouy03.github.io/simshoot](https://shenouy03.github.io/simshoot/))
-- [ ] Preprint on arXiv
+- [x] Preprint on arXiv ([arXiv:2611.37825](https://arxiv.org/abs/2611.37825))
 - [ ] Closed-Loop Reshooting Inference Code (`Planner` + `Action Simulator` + `Selector`)
 - [ ] Pretrained Weights for All 7 Single-Action LoRA Adapters
 - [ ] Single-Action Simulator Training & Progress-Aware Sampling Scripts
@@ -79,7 +79,7 @@ If you find **SimShoot** useful in your research, please consider citing our wor
 @article{ouyang2026simshoot,
   title     = {Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators},
   author    = {Ou-Yang, Shen and Chen, Dong and Lin, Xianhui and Li, Xiaoming},
-  journal   = {arXiv preprint},
+  journal   = {arXiv preprint arXiv:2611.37825},
   year      = {2026}
 }
 ```
